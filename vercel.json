@@ -15,6 +15,10 @@
     {
       "source": "/ads",
       "destination": "/ads/index.html"
+    },
+    {
+      "source": "/cv",
+      "destination": "/assets/cv/CV-Luong-Nguyen-Thu-Trang.pdf"
     }
   ]
 }
