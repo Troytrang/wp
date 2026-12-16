@@ -11,6 +11,10 @@
     {
       "source": "/zine",
       "destination": "/zine/index.html"
+    },
+    {
+      "source": "/ads",
+      "destination": "/ads/index.html"
     }
   ]
 }

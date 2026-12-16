@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thu Trang — Game Ads Reel</title>
+<meta name="description" content="Short-form video ads for mobile games by Luong Nguyen Thu Trang, video editor (Premiere Pro, After Effects, AI video tools).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ads/ads.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/ads">Thu Trang<span>.</span></a>
+  <nav>
+    <a href="#landscape">16:9</a>
+    <a href="#vertical">9:16</a>
+    <a href="#process">Process</a>
+    <a class="pill" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker"><span class="dot"></span>Game Ads Reel · 2024 – 2026</p>
+    <h1>Luong Nguyen<br>Thu Trang</h1>
+    <p class="role">Video Editor — Mobile Game Ads &amp; AI Video</p>
+    <p class="lede">Short-form ad creatives for mobile games: gameplay hooks, trailers and AI-assisted visuals, cut for every ad channel in 16:9 and 9:16.</p>
+    <ul class="stats">
+      <li><b>200+</b><span>game ad creatives delivered</span></li>
+      <li><b>2+ yrs</b><span>professional video editing</span></li>
+      <li><b>16:9 · 9:16</b><span>every size for every channel</span></li>
+    </ul>
+    <ul class="tools" id="tools"></ul>
+  </section>
+
+  <section class="reel" id="landscape">
+    <div class="sec-head"><h2>Landscape <em>16:9</em></h2><span class="count" id="n-wide"></span></div>
+    <div class="grid wide" id="g-wide"></div>
+  </section>
+
+  <section class="reel" id="vertical">
+    <div class="sec-head"><h2>Vertical <em>9:16</em></h2><span class="count" id="n-vert"></span></div>
+    <div class="grid vert" id="g-vert"></div>
+    <a class="archive" id="archive" target="_blank" rel="noopener" hidden>
+      <span>This is a selection. The full library is on Drive</span><b>See the full archive ↗</b>
+    </a>
+  </section>
+
+  <section class="process" id="process">
+    <div class="sec-head"><h2>How I make an ad</h2></div>
+    <ol>
+      <li><b>Brief &amp; storyboard</b><span>Start from the content plan and storyboard, then cut a first draft fast.</span></li>
+      <li><b>Generate</b><span>AI images and footage with Google Veo, Kling AI and Dreamania.</span></li>
+      <li><b>Composite</b><span>Blend AI visuals with in-game captures so the ad still shows the real game.</span></li>
+      <li><b>Edit &amp; motion</b><span>Pacing, hooks, motion graphics and VFX in Premiere Pro and After Effects.</span></li>
+      <li><b>Deliver</b><span>Export every size per ad channel, revise on feedback, keep files organised.</span></li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let’s make the next ad.</h2>
+    <div class="cta">
+      <button class="btn primary" id="mail" type="button"></button>
+      <a class="btn" href="/">Full portfolio ↗</a>
+    </div>
+    <p class="small">Hanoi, Vietnam · open to remote work</p>
+  </section>
+</main>
+
+<footer><span>© <span id="yr"></span> Luong Nguyen Thu Trang</span><span>Tip: click any clip to watch it with sound</span></footer>
+
+<div class="lb" id="lb" hidden>
+  <div class="lb-box" id="lb-box"><div class="lb-frame" id="lb-frame"></div>
+    <p class="lb-tip">Tip: set the player to its highest quality for the sharpest view.</p></div>
+  <button class="lb-x" id="lb-x" type="button" aria-label="Close">✕</button>
+  <button class="lb-nav prev" id="lb-prev" type="button" aria-label="Previous clip">←</button>
+  <button class="lb-nav next" id="lb-next" type="button" aria-label="Next clip">→</button>
+</div>
+
+<script src="/data.js"></script>
+<script src="/ads/ads.js"></script>
+</body>
+</html>
